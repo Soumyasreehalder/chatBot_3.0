@@ -1,0 +1,1012 @@
+Incident ID,Assignment Group,Short Description,Description,Worknote,Resolution Note
+INC000001,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated Software
+INC000002,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Updated software. Provided manual workaround
+INC000003,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reset user credentials. Network rebooted
+INC000004,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Restarted system
+INC000005,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Escalated to vendor. Updated software
+INC000006,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software
+INC000007,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing due to configuration issue.Escalated to vendor., Reconfigured settings
+INC000008,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache
+INC000009,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Provided manual workaround. Database restored
+INC000010,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.change required.,Resolved after patch deployment
+INC000011,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reset user credentials. Network rebooted
+INC000012,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing and change is required.Resolved after patch deployment., Updated software
+INC000013,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Resolved after patch deployment
+INC000014,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.code change is required.,Updated software
+INC000015,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings
+INC000016,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Network rebooted. Resolved after patch deployment
+INC000017,Logistics,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Provided manual workaround. Resolved after patch deployment
+INC000018,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor. Resolved after patch deployment
+INC000019,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000020,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Restarted system. Network rebooted
+INC000021,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Database restored
+INC000022,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000023,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Network rebooted. Restarted system
+INC000024,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000025,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Network rebooted
+INC000026,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Provided manual workaround. Network rebooted
+INC000027,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reset user credentials
+INC000028,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.no known causes,Escalated to vendor
+INC000029,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Network rebooted. Restarted system
+INC000030,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000031,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000032,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing due to cache.,Cleared cache
+INC000033,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Restarted system
+INC000034,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.configuration issue,Reconfigured settings
+INC000035,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Network rebooted
+INC000036,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings. Cleared cache
+INC000037,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Network rebooted
+INC000038,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Escalated to vendor. Provided manual workaround
+INC000039,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials
+INC000040,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor. Restarted system
+INC000041,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Reset user credentials
+INC000042,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor
+INC000043,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Provided manual workaround
+INC000044,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Provided manual workaround
+INC000045,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Updated software
+INC000046,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000047,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reset user credentials. Network rebooted
+INC000048,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000049,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000050,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Provided manual workaround. Network rebooted
+INC000051,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor. Cleared cache
+INC000052,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reset user credentials
+INC000053,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Escalated to vendor. Reset user credentials
+INC000054,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Restarted system
+INC000055,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Resolved after patch deployment. Network rebooted
+INC000056,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache
+INC000057,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000058,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Database restored
+INC000059,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000060,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing, database unavailable due to network issue.Database restored. Reset user credentials
+INC000061,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Network rebooted
+INC000062,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000063,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000064,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reconfigured settings
+INC000065,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000066,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Resolved after patch deployment. Database restored
+INC000067,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000068,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000069,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Database restored. Reset user credentials
+INC000070,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000071,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Restarted system
+INC000072,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reset user credentials. Resolved after patch deployment
+INC000073,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Provided manual workaround. Database restored
+INC000074,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Provided manual workaround
+INC000075,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Provided manual workaround
+INC000076,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Cleared cache
+INC000077,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000078,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.network issue.Resolved after patch deployment. Network rebooted
+INC000079,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software
+INC000080,Customer Service,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Reconfigured settings. Database restored
+INC000081,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings. Reset user credentials
+INC000082,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Cleared cache
+INC000083,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Escalated to vendor. Reconfigured settings
+INC000084,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000085,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Database restored
+INC000086,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Network rebooted
+INC000087,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000088,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated software
+INC000089,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.DB connection issue,Database restored. Escalated to vendor
+INC000090,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software. Escalated to vendor
+INC000091,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Network rebooted
+INC000092,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reconfigured settings
+INC000093,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.Config changes required,Reconfigured settings
+INC000094,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Cleared cache
+INC000095,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Network rebooted. Provided manual workaround
+INC000096,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Restarted system
+INC000097,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Cleared cache
+INC000098,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reset user credentials
+INC000099,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted
+INC000100,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reset user credentials
+INC000101,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Updated software
+INC000102,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000103,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000104,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software
+INC000105,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000106,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Provided manual workaround. Network rebooted
+INC000107,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Database restored
+INC000108,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Network rebooted. Cleared cache
+INC000109,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000110,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000111,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Resolved after patch deployment
+INC000112,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Network rebooted. Database restored
+INC000113,Logistics,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials
+INC000114,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Database restored
+INC000115,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000116,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000117,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted. Updated software
+INC000118,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Provided manual workaround
+INC000119,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000120,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Provided manual workaround. Reset user credentials
+INC000121,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Restarted system. Resolved after patch deployment
+INC000122,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000123,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Network rebooted
+INC000124,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Network rebooted
+INC000125,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reconfigured settings
+INC000126,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Updated software
+INC000127,Logistics,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Resolved after patch deployment
+INC000128,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000129,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000130,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Resolved after patch deployment
+INC000131,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Provided manual workaround
+INC000132,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reset user credentials
+INC000133,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000134,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings. Restarted system
+INC000135,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Network rebooted
+INC000136,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Escalated to vendor. Reset user credentials
+INC000137,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Database restored
+INC000138,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Database restored
+INC000139,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reconfigured settings
+INC000140,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reconfigured settings
+INC000141,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Escalated to vendor
+INC000142,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reconfigured settings. Database restored
+INC000143,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Network rebooted. Escalated to vendor
+INC000144,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000145,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Restarted system
+INC000146,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Resolved after patch deployment. Restarted system
+INC000147,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Provided manual workaround. Cleared cache
+INC000148,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Resolved after patch deployment
+INC000149,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated software
+INC000150,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Provided manual workaround
+INC000151,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000152,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reset user credentials
+INC000153,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Cleared cache
+INC000154,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted. Escalated to vendor
+INC000155,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000156,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Restarted system
+INC000157,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Network rebooted
+INC000158,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Cleared cache. Network rebooted
+INC000159,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Network rebooted
+INC000160,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Network rebooted
+INC000161,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reset user credentials
+INC000162,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Network rebooted. Reset user credentials
+INC000163,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Database restored
+INC000164,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system
+INC000165,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Network rebooted
+INC000166,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Resolved after patch deployment
+INC000167,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Escalated to vendor
+INC000168,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reset user credentials
+INC000169,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored. Resolved after patch deployment
+INC000170,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Cleared cache. Updated software
+INC000171,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reset user credentials. Updated software
+INC000172,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Escalated to vendor. Cleared cache
+INC000173,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials. Restarted system
+INC000174,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Escalated to vendor
+INC000175,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000176,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000177,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000178,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reconfigured settings
+INC000179,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Database restored
+INC000180,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Cleared cache
+INC000181,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Updated software
+INC000182,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Provided manual workaround
+INC000183,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Restarted system
+INC000184,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Database restored
+INC000185,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000186,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000187,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Reconfigured settings
+INC000188,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Database restored
+INC000189,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000190,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000191,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Restarted system. Escalated to vendor
+INC000192,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Resolved after patch deployment. Reset user credentials
+INC000193,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted. Updated software
+INC000194,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reconfigured settings. Escalated to vendor
+INC000195,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Provided manual workaround. Reset user credentials
+INC000196,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000197,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000198,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Escalated to vendor
+INC000199,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Resolved after patch deployment
+INC000200,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Updated software
+INC000201,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reset user credentials
+INC000202,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reconfigured settings
+INC000203,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Network rebooted
+INC000204,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Resolved after patch deployment. Network rebooted
+INC000205,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Network rebooted
+INC000206,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Cleared cache. Reconfigured settings
+INC000207,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Resolved after patch deployment
+INC000208,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Restarted system. Database restored
+INC000209,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reset user credentials
+INC000210,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Escalated to vendor. Reconfigured settings
+INC000211,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Provided manual workaround
+INC000212,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reconfigured settings
+INC000213,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000214,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Cleared cache
+INC000215,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Provided manual workaround. Updated software
+INC000216,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000217,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Restarted system. Reconfigured settings
+INC000218,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Escalated to vendor. Resolved after patch deployment
+INC000219,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Network rebooted. Reconfigured settings
+INC000220,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Network rebooted
+INC000221,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reconfigured settings. Cleared cache
+INC000222,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache
+INC000223,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reset user credentials. Network rebooted
+INC000224,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials. Updated software
+INC000225,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Network rebooted
+INC000226,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000227,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reconfigured settings
+INC000228,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000229,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reset user credentials
+INC000230,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000231,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Network rebooted
+INC000232,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Resolved after patch deployment
+INC000233,Customer Service,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Restarted system
+INC000234,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials
+INC000235,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Database restored. Network rebooted
+INC000236,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000237,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache
+INC000238,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system. Database restored
+INC000239,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reset user credentials
+INC000240,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Restarted system
+INC000241,IT support,Inventory Reconciliation Mismatch- Cycle Count, Milk Item shows mismatches in quantity-all the stores are impacted,Worknote,1.Freeze affected bins 2.Pause store  replenishment for SKU family 3.Trigger mid cycle DRP 4. Push emergency top up to all the stores
+INC000242,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Resolved after patch deployment
+INC000243,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000244,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Network rebooted
+INC000245,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Restarted system. Database restored
+INC000246,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000247,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated software
+INC000248,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Cleared cache. Updated software
+INC000249,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Cleared cache. Network rebooted
+INC000250,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000251,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Resolved after patch deployment
+INC000252,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Cleared cache
+INC000253,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted. Restarted system
+INC000254,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Resolved after patch deployment
+INC000255,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Escalated to vendor
+INC000256,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Provided manual workaround
+INC000257,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Database restored. Cleared cache
+INC000258,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted
+INC000259,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Database restored
+INC000260,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000261,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Resolved after patch deployment. Escalated to vendor
+INC000262,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000263,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored
+INC000264,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Provided manual workaround. Network rebooted
+INC000265,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reconfigured settings
+INC000266,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000267,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated software
+INC000268,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Escalated to vendor
+INC000269,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Network rebooted
+INC000270,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Database restored. Escalated to vendor
+INC000271,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000272,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Network rebooted. Database restored
+INC000273,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000274,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Cleared cache
+INC000275,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reset user credentials
+INC000276,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Restarted system
+INC000277,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system
+INC000278,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Cleared cache
+INC000279,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Network rebooted. Reset user credentials
+INC000280,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Cleared cache
+INC000281,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Escalated to vendor
+INC000282,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Cleared cache
+INC000283,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Cleared cache
+INC000284,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored
+INC000285,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reset user credentials. Reconfigured settings
+INC000286,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Provided manual workaround
+INC000287,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Restarted system
+INC000288,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000289,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Updated software
+INC000290,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reset user credentials
+INC000291,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Cleared cache
+INC000292,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reconfigured settings
+INC000293,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Resolved after patch deployment
+INC000294,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software. Network rebooted
+INC000295,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000296,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Provided manual workaround
+INC000297,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Network rebooted. Resolved after patch deployment
+INC000298,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Provided manual workaround
+INC000299,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000300,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings
+INC000301,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Updated software. Resolved after patch deployment
+INC000302,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Restarted system. Reset user credentials
+INC000303,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000304,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000305,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Escalated to vendor. Database restored
+INC000306,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache. Escalated to vendor
+INC000307,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reset user credentials
+INC000308,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Restarted system. Reconfigured settings
+INC000309,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000310,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Updated software
+INC000311,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000312,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Resolved after patch deployment
+INC000313,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Resolved after patch deployment
+INC000314,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000315,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Resolved after patch deployment. Network rebooted
+INC000316,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software. Resolved after patch deployment
+INC000317,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Provided manual workaround
+INC000318,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000319,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reset user credentials. Escalated to vendor
+INC000320,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000321,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000322,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Provided manual workaround
+INC000323,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Resolved after patch deployment. Escalated to vendor
+INC000324,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Updated software. Database restored
+INC000325,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000326,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Resolved after patch deployment. Restarted system
+INC000327,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reset user credentials. Escalated to vendor
+INC000328,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Database restored
+INC000329,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000330,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Resolved after patch deployment
+INC000331,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Restarted system
+INC000332,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Network rebooted
+INC000333,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reset user credentials
+INC000334,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Cleared cache
+INC000335,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000336,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor. Provided manual workaround
+INC000337,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Updated software
+INC000338,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Updated software
+INC000339,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000340,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Updated software
+INC000341,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Resolved after patch deployment
+INC000342,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Resolved after patch deployment. Escalated to vendor
+INC000343,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Restarted system
+INC000344,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000345,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Restarted system
+INC000346,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000347,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored
+INC000348,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000349,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Reconfigured settings
+INC000350,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Escalated to vendor. Restarted system
+INC000351,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Cleared cache
+INC000352,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reset user credentials
+INC000353,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Escalated to vendor
+INC000354,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Escalated to vendor. Cleared cache
+INC000355,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reset user credentials
+INC000356,Logistics,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Network rebooted. Restarted system
+INC000357,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Resolved after patch deployment. Network rebooted
+INC000358,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Cleared cache
+INC000359,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Database restored. Cleared cache
+INC000360,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Database restored. Reconfigured settings
+INC000361,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000362,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Network rebooted
+INC000363,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Restarted system
+INC000364,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Resolved after patch deployment. Network rebooted
+INC000365,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reset user credentials. Network rebooted
+INC000366,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Escalated to vendor
+INC000367,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Reconfigured settings. Provided manual workaround
+INC000368,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Cleared cache
+INC000369,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Restarted system
+INC000370,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reconfigured settings
+INC000371,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Escalated to vendor
+INC000372,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Network rebooted
+INC000373,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated software. Reset user credentials
+INC000374,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Cleared cache
+INC000375,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Cleared cache
+INC000376,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reconfigured settings
+INC000377,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reset user credentials. Reconfigured settings
+INC000378,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reset user credentials. Provided manual workaround
+INC000379,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Escalated to vendor. Reset user credentials
+INC000380,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reset user credentials. Database restored
+INC000381,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Cleared cache
+INC000382,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Escalated to vendor
+INC000383,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Resolved after patch deployment
+INC000384,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Cleared cache. Network rebooted
+INC000385,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reconfigured settings. Database restored
+INC000386,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Database restored. Network rebooted
+INC000387,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Network rebooted
+INC000388,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Database restored
+INC000389,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reset user credentials. Escalated to vendor
+INC000390,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Provided manual workaround
+INC000391,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Provided manual workaround
+INC000392,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Escalated to vendor
+INC000393,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software
+INC000394,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reset user credentials
+INC000395,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Restarted system
+INC000396,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Provided manual workaround
+INC000397,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings
+INC000398,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Network rebooted
+INC000399,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software
+INC000400,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software
+INC000401,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Resolved after patch deployment
+INC000402,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Provided manual workaround
+INC000403,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials. Database restored
+INC000404,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000405,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Database restored
+INC000406,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000407,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000408,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reconfigured settings
+INC000409,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Reconfigured settings. Escalated to vendor
+INC000410,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Network rebooted
+INC000411,Customer Service,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Network rebooted
+INC000412,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Restarted system. Resolved after patch deployment
+INC000413,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Database restored. Network rebooted
+INC000414,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Resolved after patch deployment
+INC000415,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Database restored. Reset user credentials
+INC000416,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000417,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Restarted system
+INC000418,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000419,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reset user credentials
+INC000420,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reconfigured settings. Provided manual workaround
+INC000421,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000422,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000423,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Restarted system
+INC000424,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Provided manual workaround
+INC000425,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Updated software. Restarted system
+INC000426,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Database restored
+INC000427,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000428,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Restarted system
+INC000429,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Cleared cache
+INC000430,Logistics,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Restarted system
+INC000431,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Escalated to vendor
+INC000432,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software
+INC000433,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000434,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Provided manual workaround
+INC000435,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reconfigured settings
+INC000436,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Cleared cache
+INC000437,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reconfigured settings
+INC000438,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Database restored
+INC000439,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Escalated to vendor. Reconfigured settings
+INC000440,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Provided manual workaround
+INC000441,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Escalated to vendor
+INC000442,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reconfigured settings
+INC000443,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor
+INC000444,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Resolved after patch deployment. Reconfigured settings
+INC000445,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reconfigured settings. Database restored
+INC000446,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000447,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Database restored. Provided manual workaround
+INC000448,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000449,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Provided manual workaround
+INC000450,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Escalated to vendor. Provided manual workaround
+INC000451,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Provided manual workaround
+INC000452,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Cleared cache
+INC000453,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000454,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Resolved after patch deployment
+INC000455,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored
+INC000456,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Updated software
+INC000457,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000458,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Escalated to vendor
+INC000459,Customer Service,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software. Reset user credentials
+INC000460,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000461,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Resolved after patch deployment. Reconfigured settings
+INC000462,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reconfigured settings
+INC000463,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Network rebooted
+INC000464,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000465,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reconfigured settings
+INC000466,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Provided manual workaround
+INC000467,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reconfigured settings
+INC000468,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000469,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reset user credentials
+INC000470,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Updated software
+INC000471,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reset user credentials
+INC000472,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000473,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reset user credentials. Restarted system
+INC000474,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings
+INC000475,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reset user credentials
+INC000476,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reconfigured settings. Escalated to vendor
+INC000477,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Updated software
+INC000478,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Database restored
+INC000479,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system. Provided manual workaround
+INC000480,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Resolved after patch deployment
+INC000481,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000482,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor
+INC000483,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Escalated to vendor
+INC000484,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000485,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Database restored
+INC000486,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000487,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000488,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Network rebooted
+INC000489,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Cleared cache
+INC000490,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache
+INC000491,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000492,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000493,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Resolved after patch deployment
+INC000494,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Database restored
+INC000495,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000496,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reconfigured settings
+INC000497,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Restarted system. Database restored
+INC000498,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Network rebooted
+INC000499,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Database restored
+INC000500,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reset user credentials
+INC000501,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Network rebooted
+INC000502,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Provided manual workaround
+INC000503,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Network rebooted
+INC000504,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reset user credentials. Database restored
+INC000505,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Restarted system
+INC000506,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Database restored
+INC000507,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Network rebooted
+INC000508,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Escalated to vendor. Database restored
+INC000509,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Updated software. Cleared cache
+INC000510,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reconfigured settings
+INC000511,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reset user credentials. Provided manual workaround
+INC000512,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reset user credentials. Provided manual workaround
+INC000513,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Resolved after patch deployment
+INC000514,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Database restored
+INC000515,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Database restored
+INC000516,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reset user credentials. Restarted system
+INC000517,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reconfigured settings
+INC000518,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Escalated to vendor. Database restored
+INC000519,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Cleared cache
+INC000520,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Escalated to vendor. Reset user credentials
+INC000521,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted. Restarted system
+INC000522,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Updated software. Reset user credentials
+INC000523,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000524,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Restarted system. Reconfigured settings
+INC000525,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache
+INC000526,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Restarted system
+INC000527,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Restarted system
+INC000528,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Updated software
+INC000529,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored
+INC000530,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software
+INC000531,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Provided manual workaround. Restarted system
+INC000532,Customer Service,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Escalated to vendor. Cleared cache
+INC000533,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000534,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Escalated to vendor. Reconfigured settings
+INC000535,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000536,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000537,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Database restored. Escalated to vendor
+INC000538,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Resolved after patch deployment
+INC000539,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reset user credentials. Network rebooted
+INC000540,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reconfigured settings. Resolved after patch deployment
+INC000541,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software. Network rebooted
+INC000542,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Restarted system
+INC000543,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Updated software
+INC000544,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reset user credentials
+INC000545,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings. Escalated to vendor
+INC000546,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Database restored. Updated software
+INC000547,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated software. Cleared cache
+INC000548,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Restarted system. Reset user credentials
+INC000549,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Restarted system. Reset user credentials
+INC000550,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000551,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Database restored. Resolved after patch deployment
+INC000552,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Escalated to vendor
+INC000553,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Updated software. Reset user credentials
+INC000554,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Provided manual workaround
+INC000555,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Cleared cache
+INC000556,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted
+INC000557,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache. Network rebooted
+INC000558,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Provided manual workaround. Reconfigured settings
+INC000559,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000560,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Resolved after patch deployment
+INC000561,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000562,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000563,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000564,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Provided manual workaround
+INC000565,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated software
+INC000566,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Provided manual workaround
+INC000567,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reconfigured settings
+INC000568,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000569,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Database restored. Network rebooted
+INC000570,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Updated software
+INC000571,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Updated software
+INC000572,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Network rebooted
+INC000573,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Cleared cache
+INC000574,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored. Reconfigured settings
+INC000575,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Resolved after patch deployment
+INC000576,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Cleared cache. Reconfigured settings
+INC000577,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Cleared cache
+INC000578,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reconfigured settings
+INC000579,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Restarted system. Cleared cache
+INC000580,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reset user credentials. Reconfigured settings
+INC000581,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reset user credentials
+INC000582,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reconfigured settings
+INC000583,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Escalated to vendor
+INC000584,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Resolved after patch deployment. Database restored
+INC000585,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reconfigured settings
+INC000586,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Escalated to vendor
+INC000587,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reconfigured settings
+INC000588,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Network rebooted. Reconfigured settings
+INC000589,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000590,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Restarted system
+INC000591,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Provided manual workaround
+INC000592,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000593,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000594,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Network rebooted
+INC000595,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000596,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored. Resolved after patch deployment
+INC000597,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reconfigured settings
+INC000598,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000599,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reset user credentials
+INC000600,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Database restored. Escalated to vendor
+INC000601,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Database restored. Updated software
+INC000602,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Resolved after patch deployment. Updated software
+INC000603,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Resolved after patch deployment
+INC000604,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Cleared cache. Provided manual workaround
+INC000605,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Cleared cache. Updated software
+INC000606,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000607,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Escalated to vendor
+INC000608,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings. Resolved after patch deployment
+INC000609,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Updated software. Network rebooted
+INC000610,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000611,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Resolved after patch deployment
+INC000612,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system. Escalated to vendor
+INC000613,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Cleared cache
+INC000614,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reconfigured settings
+INC000615,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Database restored. Escalated to vendor
+INC000616,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Cleared cache
+INC000617,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings
+INC000618,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated software. Cleared cache
+INC000619,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Cleared cache. Network rebooted
+INC000620,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reset user credentials
+INC000621,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Network rebooted
+INC000622,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000623,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Database restored. Resolved after patch deployment
+INC000624,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Escalated to vendor
+INC000625,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings. Cleared cache
+INC000626,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reconfigured settings. Provided manual workaround
+INC000627,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000628,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Cleared cache
+INC000629,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000630,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Provided manual workaround
+INC000631,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Database restored
+INC000632,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Resolved after patch deployment
+INC000633,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software
+INC000634,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Provided manual workaround. Reset user credentials
+INC000635,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Database restored
+INC000636,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Provided manual workaround
+INC000637,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Updated software
+INC000638,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reset user credentials. Database restored
+INC000639,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000640,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Escalated to vendor. Database restored
+INC000641,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Resolved after patch deployment
+INC000642,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor. Resolved after patch deployment
+INC000643,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Network rebooted
+INC000644,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Database restored
+INC000645,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor. Resolved after patch deployment
+INC000646,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Reset user credentials
+INC000647,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Cleared cache. Reset user credentials
+INC000648,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000649,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000650,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reconfigured settings
+INC000651,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000652,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Updated software. Network rebooted
+INC000653,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000654,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reconfigured settings
+INC000655,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000656,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Escalated to vendor. Resolved after patch deployment
+INC000657,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor
+INC000658,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Database restored
+INC000659,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Updated software
+INC000660,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Restarted system
+INC000661,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Updated software. Restarted system
+INC000662,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reconfigured settings
+INC000663,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Updated software
+INC000664,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Escalated to vendor
+INC000665,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000666,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Database restored
+INC000667,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Resolved after patch deployment
+INC000668,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Provided manual workaround. Network rebooted
+INC000669,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000670,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Restarted system
+INC000671,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000672,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Provided manual workaround
+INC000673,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Restarted system
+INC000674,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Network rebooted
+INC000675,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000676,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reset user credentials. Network rebooted
+INC000677,Logistics,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Network rebooted
+INC000678,Customer Service,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Resolved after patch deployment
+INC000679,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000680,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Reset user credentials
+INC000681,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Provided manual workaround
+INC000682,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software
+INC000683,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software
+INC000684,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache
+INC000685,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Provided manual workaround
+INC000686,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reconfigured settings. Escalated to vendor
+INC000687,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reset user credentials
+INC000688,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Resolved after patch deployment
+INC000689,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reset user credentials. Network rebooted
+INC000690,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Network rebooted. Database restored
+INC000691,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Resolved after patch deployment. Provided manual workaround
+INC000692,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Escalated to vendor. Updated software
+INC000693,Logistics,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Resolved after patch deployment
+INC000694,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Network rebooted
+INC000695,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Cleared cache
+INC000696,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Restarted system. Reset user credentials
+INC000697,Customer Service,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Restarted system. Updated software
+INC000698,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Database restored
+INC000699,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Updated software
+INC000700,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Database restored. Escalated to vendor
+INC000701,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Provided manual workaround. Escalated to vendor
+INC000702,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reset user credentials. Escalated to vendor
+INC000703,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reconfigured settings
+INC000704,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Resolved after patch deployment
+INC000705,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Escalated to vendor. Updated software
+INC000706,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Resolved after patch deployment. Reset user credentials
+INC000707,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Network rebooted
+INC000708,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor. Database restored
+INC000709,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000710,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Network rebooted. Provided manual workaround
+INC000711,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000712,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000713,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Cleared cache
+INC000714,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Escalated to vendor
+INC000715,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000716,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Network rebooted
+INC000717,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Restarted system. Database restored
+INC000718,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Resolved after patch deployment. Reconfigured settings
+INC000719,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000720,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Network rebooted
+INC000721,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Provided manual workaround
+INC000722,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000723,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reconfigured settings. Database restored
+INC000724,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reconfigured settings
+INC000725,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000726,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Restarted system
+INC000727,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Provided manual workaround
+INC000728,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000729,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted. Cleared cache
+INC000730,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reset user credentials. Restarted system
+INC000731,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Cleared cache
+INC000732,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Network rebooted
+INC000733,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Network rebooted
+INC000734,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Resolved after patch deployment
+INC000735,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000736,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Database restored
+INC000737,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Escalated to vendor
+INC000738,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Updated software
+INC000739,Sales,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Restarted system. Network rebooted
+INC000740,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Network rebooted
+INC000741,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Network rebooted. Reconfigured settings
+INC000742,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Restarted system
+INC000743,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reconfigured settings
+INC000744,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Updated software
+INC000745,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000746,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software
+INC000747,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials. Database restored
+INC000748,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Escalated to vendor. Database restored
+INC000749,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Resolved after patch deployment
+INC000750,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reset user credentials
+INC000751,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Network rebooted. Escalated to vendor
+INC000752,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Network rebooted
+INC000753,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Escalated to vendor. Cleared cache
+INC000754,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000755,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Cleared cache
+INC000756,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Cleared cache
+INC000757,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reset user credentials. Cleared cache
+INC000758,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reconfigured settings
+INC000759,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reconfigured settings. Updated software
+INC000760,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings
+INC000761,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000762,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Database restored. Reset user credentials
+INC000763,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Provided manual workaround
+INC000764,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reconfigured settings
+INC000765,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Resolved after patch deployment. Network rebooted
+INC000766,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted
+INC000767,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Database restored
+INC000768,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Escalated to vendor
+INC000769,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Cleared cache
+INC000770,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Resolved after patch deployment
+INC000771,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software
+INC000772,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Network rebooted
+INC000773,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Escalated to vendor
+INC000774,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials
+INC000775,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system. Network rebooted
+INC000776,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system. Updated software
+INC000777,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Escalated to vendor. Provided manual workaround
+INC000778,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials
+INC000779,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reconfigured settings
+INC000780,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000781,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Resolved after patch deployment
+INC000782,Logistics,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Escalated to vendor
+INC000783,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000784,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Database restored
+INC000785,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000786,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Updated software
+INC000787,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reconfigured settings. Cleared cache
+INC000788,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Provided manual workaround
+INC000789,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000790,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Network rebooted
+INC000791,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Provided manual workaround
+INC000792,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials
+INC000793,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000794,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000795,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000796,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reconfigured settings
+INC000797,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Escalated to vendor. Provided manual workaround
+INC000798,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Database restored. Restarted system
+INC000799,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Escalated to vendor
+INC000800,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Resolved after patch deployment
+INC000801,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Escalated to vendor
+INC000802,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Database restored
+INC000803,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reset user credentials
+INC000804,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software
+INC000805,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Provided manual workaround. Updated software
+INC000806,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reset user credentials
+INC000807,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Provided manual workaround. Database restored
+INC000808,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Escalated to vendor. Restarted system
+INC000809,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Database restored. Provided manual workaround
+INC000810,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reset user credentials. Provided manual workaround
+INC000811,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Database restored. Resolved after patch deployment
+INC000812,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000813,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Resolved after patch deployment. Cleared cache
+INC000814,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reconfigured settings
+INC000815,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Network rebooted
+INC000816,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reset user credentials. Resolved after patch deployment
+INC000817,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored
+INC000818,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000819,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reconfigured settings. Restarted system
+INC000820,Logistics,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Database restored. Reset user credentials
+INC000821,Customer Service,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Reset user credentials
+INC000822,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000823,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Provided manual workaround. Reset user credentials
+INC000824,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reconfigured settings. Provided manual workaround
+INC000825,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,
+INC000826,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Resolved after patch deployment
+INC000827,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system. Provided manual workaround
+INC000828,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reset user credentials. Escalated to vendor
+INC000829,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000830,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,
+INC000831,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000832,Customer Service,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reset user credentials. Network rebooted
+INC000833,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache. Updated software
+INC000834,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Resolved after patch deployment
+INC000835,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Resolved after patch deployment
+INC000836,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Network rebooted. Updated software
+INC000837,Customer Service,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache
+INC000838,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor
+INC000839,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Escalated to vendor
+INC000840,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Provided manual workaround
+INC000841,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system
+INC000842,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reset user credentials
+INC000843,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software. Escalated to vendor
+INC000844,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000845,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Restarted system
+INC000846,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Cleared cache
+INC000847,Sales,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Escalated to vendor
+INC000848,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored
+INC000849,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software
+INC000850,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reconfigured settings
+INC000851,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000852,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated software
+INC000853,Finance,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored
+INC000854,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000855,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000856,Customer Service,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Database restored
+INC000857,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Escalated to vendor
+INC000858,Finance,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000859,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Provided manual workaround
+INC000860,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Cleared cache
+INC000861,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software. Resolved after patch deployment
+INC000862,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Provided manual workaround
+INC000863,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reset user credentials. Database restored
+INC000864,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reset user credentials
+INC000865,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000866,IT Support,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Updated software
+INC000867,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reconfigured settings
+INC000868,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated software
+INC000869,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Cleared cache
+INC000870,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system. Reset user credentials
+INC000871,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Cleared cache
+INC000872,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Escalated to vendor
+INC000873,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Resolved after patch deployment. Database restored
+INC000874,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000875,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000876,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Database restored
+INC000877,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Escalated to vendor. Reconfigured settings
+INC000878,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Resolved after patch deployment
+INC000879,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reset user credentials
+INC000880,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Cleared cache
+INC000881,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reconfigured settings
+INC000882,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000883,Finance,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000884,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000885,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Cleared cache
+INC000886,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Database restored. Updated software
+INC000887,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000888,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Restarted system. Network rebooted
+INC000889,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Network rebooted
+INC000890,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000891,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000892,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Cleared cache
+INC000893,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software
+INC000894,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000895,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000896,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Network rebooted
+INC000897,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reconfigured settings
+INC000898,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials. Resolved after patch deployment
+INC000899,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Resolved after patch deployment
+INC000900,Logistics,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Provided manual workaround. Reconfigured settings
+INC000901,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000902,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000903,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reconfigured settings
+INC000904,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Reset user credentials
+INC000905,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted
+INC000906,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor
+INC000907,IT Support,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Cleared cache
+INC000908,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system. Provided manual workaround
+INC000909,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Escalated to vendor. Reconfigured settings
+INC000910,Sales,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Provided manual workaround. Reconfigured settings
+INC000911,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Updated software. Restarted system
+INC000912,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000913,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted. Updated software
+INC000914,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Resolved after patch deployment
+INC000915,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reset user credentials. Escalated to vendor
+INC000916,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Resolved after patch deployment
+INC000917,Finance,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Escalated to vendor. Provided manual workaround
+INC000918,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Cleared cache
+INC000919,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Database restored. Escalated to vendor
+INC000920,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Cleared cache
+INC000921,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software
+INC000922,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Network rebooted
+INC000923,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Provided manual workaround. Reset user credentials
+INC000924,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reconfigured settings
+INC000925,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Updated software
+INC000926,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Network rebooted. Updated software
+INC000927,Customer Service,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Provided manual workaround
+INC000928,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Updated software. Database restored
+INC000929,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000930,Logistics,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Escalated to vendor
+INC000931,Logistics,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system
+INC000932,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reconfigured settings
+INC000933,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Updated software
+INC000934,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000935,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Reset user credentials. Database restored
+INC000936,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,
+INC000937,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Escalated to vendor
+INC000938,Finance,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Restarted system
+INC000939,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Restarted system. Network rebooted
+INC000940,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials. Database restored
+INC000941,IT Support,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Updated software
+INC000942,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Reset user credentials
+INC000943,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000944,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Updated software
+INC000945,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Cleared cache
+INC000946,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Escalated to vendor
+INC000947,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Updated software
+INC000948,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Cleared cache
+INC000949,Finance,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000950,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Reconfigured settings. Resolved after patch deployment
+INC000951,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Restarted system. Escalated to vendor
+INC000952,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Reconfigured settings
+INC000953,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Updated software
+INC000954,Logistics,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reset user credentials. Database restored
+INC000955,Finance,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Provided manual workaround. Escalated to vendor
+INC000956,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Updated software. Resolved after patch deployment
+INC000957,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Network rebooted
+INC000958,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Provided manual workaround
+INC000959,Customer Service,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000960,Logistics,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Provided manual workaround
+INC000961,Customer Service,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Resolved after patch deployment
+INC000962,Sales,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,
+INC000963,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Reset user credentials. Cleared cache
+INC000964,IT Support,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Network rebooted
+INC000965,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Restarted system. Reconfigured settings
+INC000966,Finance,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Resolved after patch deployment
+INC000967,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software. Reconfigured settings
+INC000968,Logistics,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Cleared cache. Database restored
+INC000969,IT Support,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Network rebooted
+INC000970,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Database restored. Escalated to vendor
+INC000971,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Updated software
+INC000972,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Escalated to vendor
+INC000973,Logistics,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000974,IT Support,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Network rebooted
+INC000975,IT Support,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Escalated to vendor
+INC000976,Logistics,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,
+INC000977,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Resolved after patch deployment
+INC000978,IT Support,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor
+INC000979,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Restarted system
+INC000980,Finance,Login failure,Detailed explanation of issue: Login failure.,Worknote: Investigated issue related to login failure.,Reset user credentials. Resolved after patch deployment
+INC000981,Logistics,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,Restarted system. Database restored
+INC000982,Sales,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,Database restored. Network rebooted
+INC000983,Sales,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Reconfigured settings. Database restored
+INC000984,Customer Service,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,Resolved after patch deployment
+INC000985,Customer Service,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Cleared cache
+INC000986,Sales,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Updated software
+INC000987,IT Support,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,
+INC000988,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Escalated to vendor
+INC000989,Finance,Payment gateway timeout,Detailed explanation of issue: Payment gateway timeout.,Worknote: Investigated issue related to payment gateway timeout.,Restarted system
+INC000990,Sales,Incorrect pricing,Detailed explanation of issue: Incorrect pricing.,Worknote: Investigated issue related to incorrect pricing.,
+INC000991,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Reconfigured settings
+INC000992,Customer Service,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Resolved after patch deployment. Network rebooted
+INC000993,Logistics,Network connectivity problem,Detailed explanation of issue: Network connectivity problem.,Worknote: Investigated issue related to network connectivity problem.,Escalated to vendor
+INC000994,Sales,Email not received,Detailed explanation of issue: Email not received.,Worknote: Investigated issue related to email not received.,Reset user credentials. Provided manual workaround
+INC000995,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,Cleared cache. Provided manual workaround
+INC000996,Customer Service,Report generation failed,Detailed explanation of issue: Report generation failed.,Worknote: Investigated issue related to report generation failed.,
+INC000997,Customer Service,Inventory mismatch,Detailed explanation of issue: Inventory mismatch.,Worknote: Investigated issue related to inventory mismatch.,
+INC000998,Sales,Barcode scanner issue,Detailed explanation of issue: Barcode scanner issue.,Worknote: Investigated issue related to barcode scanner issue.,
+INC000999,Logistics,POS system error,Detailed explanation of issue: POS system error.,Worknote: Investigated issue related to pos system error.,Reconfigured settings
+INC001000,IT Support,Order not syncing,Detailed explanation of issue: Order not syncing.,Worknote: Investigated issue related to order not syncing.,Cleared cache
+INC001001,IT Support,User Access,Detailed explanation of issue: I am not able to access VDE with my User ID TZY9ZY,Worknote: Getting error as- Contact system administrator for account related issues,Account renewed
+INC001002,IT Support,Unable to login,Detailed explanation of issue: I am not able to login to VDE ,Worknote: Getting error as- Account Locked,Account unlocked
+INC001003,IT Support,User Access issue,Detailed explanation of issue: Account is locked,Worknote: Getting error as- Account disabled,Account unlocked
+INC001004,IT support,Master Data Error-UOM Misconfiguration, Supplier Case set to 12 EA instad of 24 EA-PO quantities doubled,Worknote,1.Put Open POs on hold 2.notify suppliers of amended case pac 3.Correct UOM in SAP 4. trigger PO amendment workflow 5.regenerate ASNs contact L2 support team to execute the above steps
+INC0005601,SAP Master Data Support,SAP master data mismatch due to network delay,SAP material master records failed to synchronize between ECC and S4 systems due to intermittent WAN latency,Identified long round‑trip latency during replication window,1. Restarted MDG replication services. 2. Forced manual sync using BDLS. 3. Cleared stuck entries from SLG1 logs. 4. Validated corrected master data in S4. 5. Confirmed stable WAN performance post-fix.
+INC0005602,SAP Basis Team,SAP master data mismatch due to DB unavailability,Material master updates not saved because the HANA DB index server was temporarily unavailable,Checked index server alerts in SAP HANA Studio,1. Restarted HANA index server. 2. Reprocessed failed IDocs from BD87. 3. Executed consistency check via SE14. 4. Reposted master data entries using MM17. 5. Verified DB availability and sync status.
+INC0005603,SAP Integration Team,Material master sync failure between SAP systems,IDocs for material master replication stuck in status 51 due to RFC connection timeouts,Reviewed RFC destination SM59 logs,1. Reset RFC destination and reauthenticated. 2. Reprocessed IDocs from BD87. 3. Cleared queue blockages in SMQ2. 4. Synced material groups via DRFOUT. 5. Verified successful cross-system sync.
+INC0005604,SAP Data Governance,SAP vendor master mismatch,Vendor master fields (address & bank data) inconsistent between MDG and ECC due to partial replication,Found missing change pointers in BDCP2,1. Regenerated missing change pointers. 2. Triggered DRF replication via MDG. 3. Corrected inconsistent entries using BP transaction. 4. Synced bank master (BNK) table. 5. Validated full vendor master alignment.
+INC0005605,SAP Functional MM Team,SAP customer master data mismatch,Customer master attributes in sales org not matching ECC source data due to failed replication batch,Investigated SMW01 replication logs,1. Restarted CRM middleware queues. 2. Repaired failed BDoc messages. 3. Synced sales-area-specific customer data. 4. Updated partner functions in VD02. 5. Verified account group & address info post-correction.
+INC0005606,SAP PLM Team,SAP BOM master data inconsistent,BOM component data not reflected in FG material due to failed background job,Found dump in job log for program CS_BOM_REFRESH,1. Cleaned corrupted BOM entries using CS20. 2. Restarted background BOM refresh job. 3. Regenerated BOM explosion list (CS11). 4. Synced BOM changes with MRP run. 5. Validated final FG material structure.
+INC0005607,SAP Plant Ops Support,Plant master data not updating in SAP,SAP plant configuration changes not flowing to downstream modules due to lock entries in T001W,Saw lock contention in SM12,1. Removed hanging lock entry for plant config. 2. Re-ran config transport import. 3. Triggered master data redistribution. 4. Synced plant attributes with WM module. 5. Confirmed end‑to‑end plant update.
